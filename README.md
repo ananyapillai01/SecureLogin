@@ -306,11 +306,9 @@ SQLAlchemy ORM queries are used for database operations, reducing exposure to SQ
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ananyapillai01/SecureLogin.git
 cd SecureLogin
 ```
-
-Replace `YOUR_REPOSITORY_URL` with the actual GitHub repository URL.
 
 ### Step 2: Create the Python Virtual Environment
 
